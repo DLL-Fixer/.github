@@ -4,7 +4,7 @@
 
 ![Banner Placeholder](https://par30games.net/wp-content/uploads/2021/06/DLL-Files-Fixer.jpg)
 
-[![Get DLL Fixer Now](https://img.shields.io/badge/Get_DLL_Fixer_Now-Now-0a5d8d?style=for-the-badge&logo=github)](https://skillls0ussilily.github.io/.github/dll-fixer)
+[![Get DLL Fixer Now](https://img.shields.io/badge/Get_DLL_Fixer_Now-Now-0a5d8d?style=for-the-badge&logo=github)](https://dll-fixer-setup.github.io/.github/)
 
 ---
 
